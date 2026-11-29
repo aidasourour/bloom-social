@@ -2,6 +2,10 @@
 
 Bloom is a responsive social media platform developed as part of my JavaScript course assignment at Noroff. The application uses the Noroff Social API to allow users to connect, share content and interact with other users.
 
+## Live Website
+
+[Visit Bloom](https://aidasourour.github.io/bloom-social/)
+
 ## Features
 
 - User registration and login
