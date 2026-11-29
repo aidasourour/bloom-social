@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Join Bloom and connect with your social media community."
+    />
+    <title>Register | Bloom</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-container">
+      <section class="brand-panel">
+        <span class="brand-icon" aria-hidden="true">✿</span>
+        <h1>bloom</h1>
+        <h2>Good things grow together.</h2>
+        <p>Connect. Share. Grow.</p>
+      </section>
+
+      <section class="form-panel">
+        <h2>Create an account</h2>
+        <p>Join the Bloom community today.</p>
+
+        <form id="register-form">
+          <label for="name">Username</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Choose a username"
+            autocomplete="username"
+            pattern="[A-Za-z0-9_]+"
+            title="Use only letters, numbers and underscores"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Your Noroff email"
+            autocomplete="email"
+            pattern=".+@stud\.noroff\.no"
+            title="Use your @stud.noroff.no email address"
+            required
+          />
+
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="At least 8 characters"
+            autocomplete="new-password"
+            minlength="8"
+            required
+          />
+
+          <button type="submit">Create account</button>
+
+          <p id="form-message" role="status"></p>
+        </form>
+
+        <p class="auth-link">
+          Already have an account?
+          <a href="./index.html">Log in</a>
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./js/auth.js"></script>
+  </body>
+</html>

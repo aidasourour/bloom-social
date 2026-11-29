@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore user profiles and their posts on Bloom."
+    />
+    <title>Profile | Bloom</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="./feed.html" class="logo">✿ bloom</a>
+
+      <nav class="header-nav">
+        <a href="./feed.html">Home feed</a>
+        <a href="./profile.html">My profile</a>
+        <button id="logout-button">Log out</button>
+      </nav>
+    </header>
+
+    <main class="profile-layout">
+      <a href="./feed.html" class="back-link"> ← Back to feed </a>
+
+      <p id="profile-message" role="status">Loading profile...</p>
+
+      <section id="profile-card" class="profile-card" hidden>
+        <div class="profile-banner">
+          <img id="profile-banner" src="./assets/favicon.svg" alt="" hidden />
+        </div>
+
+        <div class="profile-info">
+          <div class="profile-top">
+            <img
+              id="profile-avatar"
+              class="profile-avatar"
+              src="./assets/favicon.svg"
+              alt="Profile picture"
+              hidden
+            />
+
+            <div class="profile-name">
+              <h1 id="profile-name"></h1>
+              <p id="profile-username"></p>
+            </div>
+
+            <button id="follow-button" hidden>Follow</button>
+          </div>
+
+          <p id="profile-bio"></p>
+
+          <div class="profile-stats">
+            <div>
+              <strong id="posts-count">0</strong>
+              <span>Posts</span>
+            </div>
+
+            <div>
+              <strong id="followers-count">0</strong>
+              <span>Followers</span>
+            </div>
+
+            <div>
+              <strong id="following-count">0</strong>
+              <span>Following</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="profile-posts">
+        <h2>Posts</h2>
+
+        <p id="profile-posts-message" role="status"></p>
+
+        <div id="profile-posts-container"></div>
+
+        <div class="pagination">
+          <button id="profile-load-more" type="button" hidden>
+            Load more posts
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Bloom — Connect. Share. Grow.</p>
+    </footer>
+
+    <script type="module" src="./js/profile.js"></script>
+  </body>
+</html>
